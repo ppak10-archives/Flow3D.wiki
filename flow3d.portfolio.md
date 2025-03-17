@@ -18,21 +18,4 @@ Creates portfolio output directory for workspaces.
 
 ## flow3d.portfolio.workspace module
 
-### *class* flow3d.portfolio.workspace.PortfolioWorkspace
-
-Bases: `object`
-
-Portfolio class for Workspace methods
-
-#### create_workspace(name=None, portfolio_path=None, \*\*kwargs)
-
-Creates folder to store data related to Flow3D workspace.
-
-@param name: Name of workspace
-@param portfolio_path: Override of portfolio path
-
 ## Module contents
-
-### *class* flow3d.portfolio.Portfolio(portfolio_path='out', verbose=False, \*\*kwargs)
-
-Bases: [`PortfolioBase`](#flow3d.portfolio.base.PortfolioBase), [`PortfolioWorkspace`](#flow3d.portfolio.workspace.PortfolioWorkspace)
